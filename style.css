@@ -1,0 +1,4 @@
+body { margin:0; overflow:hidden; background:#000; }
+canvas { display:block; }
+#ui { position:absolute; top:20px; left:20px; color:#0ff; font-family:monospace; font-size:18px; text-shadow:0 0 10px #0ff; }
+#timer, #speed, #distance { margin-bottom:8px; }
